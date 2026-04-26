@@ -1,0 +1,47 @@
+{
+  "name": "@winsznx/pixsdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for the STX Canvas — a 100x100 collaborative pixel grid on Stacks",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "stacks",
+    "stx",
+    "canvas",
+    "pixel",
+    "blockchain",
+    "sdk"
+  ],
+  "author": "winsznx",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/winsznx/pixsdk.git"
+  },
+  "peerDependencies": {
+    "@stacks/transactions": ">=6.0.0",
+    "@stacks/network": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@stacks/network": "^6.13.0",
+    "@stacks/transactions": "^6.15.0",
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
